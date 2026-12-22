@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "lang": "pt-BR",
+    "title": "Santin Gelato Artesanal — Sorvete de verdade, de Ubatuba para o mundo",
+    "description": "Gelato fresco, artesanal e natural nascido em Ubatuba. 8 lojas no litoral norte de SP, Vale do Paraíba e Campos do Jordão. Encontre a Santin mais perto de você.",
+    "url": "[COMPLETAR: domínio final, ex. https://santingelato.com/]",
+    "ogImage": "assets/img/banner-principal.webp"
+  },
+  "brand": {
+    "name": "Santin Gelato Artesanal",
+    "logoAlt": "Santin gelato artesanal",
+    "instagram": "[COMPLETAR: URL do Instagram]",
+    "facebook": "[COMPLETAR: URL do Facebook]"
+  },
+  "nav": {
+    "camadas": "A casquinha",
+    "feito": "Artesanal",
+    "sabores": "Sabores",
+    "lojas": "Lojas",
+    "cta": "Encontrar loja",
+    "franquia": "Franquia",
+    "vagas": "Vagas"
+  },
+  "loader": "Montando sua casquinha",
+  "hero": {
+    "kicker": "Fresco · Artesanal · Natural",
+    "h1a": "Sorvete de",
+    "h1b": "verdade.",
+    "lead": "É mais que sorvete: é cuidado e propósito. Santin, de Ubatuba para o mundo — e agora pertinho de você.",
+    "cta": "Encontrar a loja mais perto",
+    "cta2": "Ver sabores",
+    "hint": "Role para descobrir",
+    "photoAlt": "Casquinha Santin com duas bolas de chocolate e calda escorrendo sobre fundo amarelo"
+  },
+  "marquee": [
+    "Fresco",
+    "Artesanal",
+    "Natural",
+    "De Ubatuba para o mundo"
+  ],
+  "camadas": {
+    "kicker": "Camada por camada",
+    "title": "Três promessas, uma casquinha.",
+    "steps": [
+      {
+        "n": "01",
+        "t": "Fresco",
+        "d": "Sorvete de verdade para pessoas de verdade. Sem atalho entre o ingrediente e a sua colher."
+      },
+      {
+        "n": "02",
+        "t": "Artesanal",
+        "d": "Bola por bola, no ponto certo. Cada sabor tem receita, tempo e mão de quem faz."
+      },
+      {
+        "n": "03",
+        "t": "Natural",
+        "d": "O sabor vem de onde deve vir: da fruta, do cacau, do leite. O resto é cuidado."
+      }
+    ]
+  },
+  "feito": {
+    "kicker": "Feito à mão",
+    "title": "É mais que sorvete.",
+    "sub": "É cuidado e propósito.",
+    "band": "cuidado & propósito · ",
+    "photos": [
+      {
+        "src": "assets/img/alvorada3772.webp",
+        "alt": "Casquinha de chocolate com calda escorrendo, fundo amarelo"
+      },
+      {
+        "src": "assets/img/alvorada1023476.webp",
+        "alt": "Copinho Santin recebendo calda de chocolate, fundo laranja"
+      },
+      {
+        "src": "assets/img/alvorada3974.webp",
+        "alt": "Casquinha de creme com biscoito, fundo amarelo"
+      },
+      {
+        "src": "assets/img/alvorada3170.webp",
+        "alt": "Pote de gelato de doce com biscoitos ao redor"
+      },
+      {
+        "src": "assets/img/alvorada3862.webp",
+        "alt": "Casquinha de creme com calda, fundo amarelo"
+      },
+      {
+        "src": "assets/img/alvorada4075.webp",
+        "alt": "Copinho Santin de chocolate com colher e calda"
+      },
+      {
+        "src": "assets/img/alvorada3275-1.webp",
+        "alt": "Copinho Santin de chocolate entre barras de chocolate"
+      }
+    ],
+    "stats": [
+      {
+        "num": 8,
+        "label": "lojas para visitar"
+      },
+      {
+        "num": 7,
+        "label": "dias por semana abertas"
+      },
+      {
+        "num": 1,
+        "label": "origem: Ubatuba, SP"
+      }
+    ]
+  },
+  "sabores": {
+    "kicker": "Sabores da estação",
+    "title": "Escolha o seu sabor.",
+    "hint": "Role para o lado →",
+    "items": [
+      {
+        "name": "Red Velvet",
+        "desc": "O clássico natalino da Santin está de volta: sorvete de cream cheese, pedaços de bolo red velvet e muita calda de amarena. Contém glúten.",
+        "img": "assets/img/banner-red-velvet.webp",
+        "alt": "Banner do sabor Red Velvet com casquinhas e morangos",
+        "scoop": "#E78FA0",
+        "drizzle": false
+      },
+      {
+        "name": "Taco de Maracujá",
+        "desc": "Novo sabor: sorvete de mousse de maracujá e brigadeiro de maracujá, finalizado com chocolate belga.",
+        "img": "assets/img/banner-taco-de-maracuja.webp",
+        "alt": "Taco de maracujá coberto de chocolate",
+        "scoop": "#F2B33D",
+        "drizzle": true
+      },
+      {
+        "name": "Baunilha com Crocante de Macadâmia",
+        "desc": "E calda de caramelo salgado.",
+        "img": "assets/img/banner-macadamia.webp",
+        "alt": "Casquinha de baunilha com crocante de macadâmia",
+        "scoop": "#EED9AE",
+        "drizzle": false
+      },
+      {
+        "name": "Torta de Limão",
+        "desc": "Sorvete cremoso de limão, edição de Natal.",
+        "img": "assets/img/banner-torta-de-limao.webp",
+        "alt": "Casquinha de torta de limão com limões",
+        "scoop": "#E9EDB8",
+        "drizzle": false
+      },
+      {
+        "name": "Natal Artesanal",
+        "desc": "Desejo, fartura & verdade. Edição especial e limitada.",
+        "img": "assets/img/banner-principal.webp",
+        "alt": "Banner Natal Artesanal com casquinhas de vários sabores",
+        "scoop": "#5A2A18",
+        "drizzle": true
+      },
+      {
+        "name": "E muito mais no balcão",
+        "desc": "Conheça todos os nossos sabores na loja mais perto de você.",
+        "img": "assets/img/sabores.webp",
+        "alt": "Copo de gelato de chocolate — conheça nossos sabores",
+        "scoop": "#4A2416",
+        "drizzle": true
+      }
+    ]
+  },
+  "derrete": {
+    "kicker": "Da Barra ao mundo",
+    "title": "Deixa derreter…",
+    "sub": "…e cada gota vira um endereço."
+  },
+  "lojas": {
+    "kicker": "Onde estamos",
+    "title": "8 lojas. Uma delas é a sua.",
+    "geo": "Usar minha localização",
+    "geoWorking": "Procurando…",
+    "geoNearest": "A mais perto de você:",
+    "geoKm": "km em linha reta (aprox.)",
+    "geoError": "Não foi possível pegar sua localização. Escolha a loja na lista.",
+    "route": "Como chegar",
+    "hoursLabel": "Horário",
+    "mapLabel": "Mapa das lojas Santin no litoral norte de SP, Vale do Paraíba e Campos do Jordão",
+    "ocean": "Oceano Atlântico",
+    "island": "Ilhabela",
+    "stores": [
+      {
+        "id": "itagua",
+        "name": "Itaguá",
+        "city": "Ubatuba",
+        "address": "Av. Leovigildo Dias Vieira, 142 – Barra da Lagoa, Ubatuba – SP",
+        "hours": "Todos os dias: 10h30 às 00h",
+        "openingHours": "Mo-Su 10:30-24:00",
+        "lat": -23.456,
+        "lon": -45.056
+      },
+      {
+        "id": "enseada",
+        "name": "Enseada",
+        "city": "Ubatuba",
+        "address": "Av. Marginal, 900 – Praia da Enseada, Ubatuba – SP",
+        "hours": "Todos os dias: 14h às 22h30",
+        "openingHours": "Mo-Su 14:00-22:30",
+        "lat": -23.494,
+        "lon": -45.091
+      },
+      {
+        "id": "praia-grande",
+        "name": "Praia Grande",
+        "city": "Ubatuba",
+        "address": "Rua Paul Harris, 40 – Loja 05 [COMPLETAR: bairro, cidade]",
+        "hours": "Todos os dias: 14h às 23h",
+        "openingHours": "Mo-Su 14:00-23:00",
+        "lat": -23.472,
+        "lon": -45.07
+      },
+      {
+        "id": "caraguatatuba",
+        "name": "Caraguatatuba",
+        "city": "Caraguatatuba",
+        "address": "Av. Dr. Arthur da Costa Filho, 369 – Sumaré, Caraguatatuba – SP",
+        "hours": "Todos os dias: 12h às 23h",
+        "openingHours": "Mo-Su 12:00-23:00",
+        "lat": -23.622,
+        "lon": -45.41
+      },
+      {
+        "id": "taubate",
+        "name": "Taubaté",
+        "city": "Taubaté",
+        "address": "Av. Itália, 163 – Independência, Taubaté – SP",
+        "hours": "Seg a qui: 12h às 22h · Sex a dom: 11h às 23h",
+        "openingHours": "Mo-Th 12:00-22:00, Fr-Su 11:00-23:00",
+        "lat": -23.023,
+        "lon": -45.56
+      },
+      {
+        "id": "taubate-shopping",
+        "name": "Taubaté Shopping",
+        "city": "Taubaté",
+        "address": "Praça de alimentação, ao lado do KFC [COMPLETAR: endereço do shopping]",
+        "hours": "Todos os dias: 11h às 22h",
+        "openingHours": "Mo-Su 11:00-22:00",
+        "lat": -23.03,
+        "lon": -45.577
+      },
+      {
+        "id": "jacarei",
+        "name": "Jacareí",
+        "city": "Jacareí",
+        "address": "R. Jorge Madid, 67 – Loja 10 – Centro, Jacareí – SP",
+        "hours": "Todos os dias: 12h às 22h",
+        "openingHours": "Mo-Su 12:00-22:00",
+        "lat": -23.305,
+        "lon": -45.966
+      },
+      {
+        "id": "campos-do-jordao",
+        "name": "Campos do Jordão",
+        "city": "Campos do Jordão",
+        "address": "Parque Capivari: Rua Engenheiro Diogo José de Carvalho, 1291 – Vila Capivari, Campos do Jordão – SP",
+        "hours": "Seg a qui: 09h às 21h · Sex a dom: 09h às 22h",
+        "openingHours": "Mo-Th 09:00-21:00, Fr-Su 09:00-22:00",
+        "lat": -22.733,
+        "lon": -45.58
+      }
+    ]
+  },
+  "fim": {
+    "title": "Venha provar.",
+    "lead": "Sorvete de verdade para pessoas de verdade. Tem uma Santin esperando por você.",
+    "cta": "Achar a loja mais perto de mim",
+    "follow": "Siga a Santin",
+    "copy": "© 2026 Santin Gelato Artesanal. Todos os direitos reservados.",
+    "all": "Ver todas as lojas"
+  },
+  "faq": {
+    "kicker": "Perguntas frequentes",
+    "title": "Tudo o que você quer saber antes de ir.",
+    "items": [
+      {
+        "q": "Onde tem Santin Gelato Artesanal perto de mim?",
+        "auto": "stores"
+      },
+      {
+        "q": "Qual o horário de funcionamento das lojas Santin?",
+        "auto": "hours"
+      },
+      {
+        "q": "De onde é a Santin?",
+        "a": "A Santin é de Ubatuba, no litoral norte de São Paulo. O lema da casa é: de Ubatuba para o mundo."
+      },
+      {
+        "q": "O que é o gelato da Santin?",
+        "a": "Sorvete fresco, artesanal e natural — sorvete de verdade para pessoas de verdade. É mais que sorvete: é cuidado e propósito."
+      },
+      {
+        "q": "Quais são os sabores da estação?",
+        "auto": "flavors"
+      },
+      {
+        "q": "A Santin abre todos os dias?",
+        "a": "Sim. Todas as 8 lojas abrem todos os dias da semana; os horários variam por loja."
+      }
+    ]
+  },
+  "franquia": {
+    "kicker": "Seja um franqueado",
+    "title": "Leve a Santin para a sua cidade.",
+    "lead": "Sorvete fresco, artesanal e natural, nascido numa pequena cozinha no Itaguá, em Ubatuba. A marca está pronta para crescer com novos franqueados.",
+    "badges": [
+      "9º melhor sorvete do Brasil",
+      "Certificação GPTW",
+      "Tripadvisor Travellers' Choice 2024"
+    ],
+    "nums": [
+      {
+        "label": "Investimento",
+        "pre": "a partir de",
+        "value": "R$ 400 mil"
+      },
+      {
+        "label": "Taxa de franquia",
+        "value": "R$ 70 mil"
+      },
+      {
+        "label": "Royalties",
+        "value": "3%"
+      },
+      {
+        "label": "Prazo de retorno",
+        "pre": "estimado em",
+        "value": "24 meses"
+      }
+    ],
+    "note": "Valores de referência divulgados pela Santin. Retorno e faturamento são estimativas: dependem do formato, do ponto e da gestão. As condições completas estão na Circular de Oferta de Franquia (COF).",
+    "cta": "Quero ser franqueado",
+    "url": "https://santin-franquias.netlify.app/"
+  },
+  "vagas": {
+    "kicker": "Vagas",
+    "title": "Trabalhe com a gente.",
+    "lead": "Sorvete fresco, artesanal e natural, feito com carinho em Ubatuba. Que tal fazer parte desse time?",
+    "cta": "Ver vagas e me candidatar",
+    "url": "https://santingelato.com/vagas/"
+  }
+}

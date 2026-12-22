@@ -1,0 +1,15 @@
+/* Santin — paleta y tipografías. Editar solo acá para cambiar colores. */
+:root {
+  --vinho: #7A0026;        /* burgundy de la marca */
+  --vinho-escuro: #4A0017;
+  --amarelo: #F6B400;      /* fondo de las fotos de producto */
+  --laranja: #F05A1A;
+  --creme: #FFF1D6;
+  --areia: #F8E6B8;        /* beige-amarillo claro: fondo de la opción B */
+  --tinta: #21070E;
+  --verde: #0F3D2B;        /* edición Natal */
+  --chocolate: #4A2416;
+
+  --fonte-titulos: 'Fraunces', Georgia, serif;
+  --fonte-texto: 'Manrope', system-ui, sans-serif;
+}
